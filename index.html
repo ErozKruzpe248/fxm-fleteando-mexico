@@ -13,6 +13,8 @@
     <meta property="og:image" content="https://fleteandopormexico.com/assets/og-image.jpg" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
+    <link rel="preload" as="image" href="assets/hero-final-movil.webp" media="(width <= 760px)" fetchpriority="high" />
+    <link rel="preload" as="image" href="assets/hero-final.webp" media="(width > 760px)" fetchpriority="high" />
     <link rel="stylesheet" href="styles.css" />
     <link rel="icon" type="image/png" href="assets/favicon-96x96.png" sizes="96x96" />
     <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
@@ -24,7 +26,7 @@
     <header>
       <nav>
         <a href="#home" aria-label="Inicio">
-          <img src="assets/logo-fleteando-negro.png" alt="Fleteando México" class="site-logo" />
+          <img src="assets/logo-fleteando-negro.png" width="300" height="87" alt="Fleteando México" class="site-logo" />
         </a>
         <ul>
           <li><a href="#services">Servicios</a></li>
@@ -71,7 +73,7 @@ durante todo el trayecto.</p>
       <section id="coverage" class="fade-in" aria-labelledby="coverage-title">
         <h2 id="coverage-title">Cobertura</h2>
         <figure>
-          <img src="assets/cobertura-referencia.png" alt="Mapa de cobertura FXM en México" />
+          <img src="assets/cobertura-referencia.webp" width="1536" height="1024" loading="lazy" decoding="async" alt="Mapa de cobertura FXM en México" />
           <figcaption>Cobertura nacional</figcaption>
         </figure>
       </section>
@@ -221,7 +223,7 @@ durante todo el trayecto.</p>
     </main>
 
     <footer>
-      <img src="assets/logo-blanco.png" alt="Fleteando México" class="site-logo footer-logo" />
+      <img src="assets/logo-blanco.webp" width="480" height="320" loading="lazy" decoding="async" alt="Fleteando México" class="site-logo footer-logo" />
       <p>Contacto: Guadalupe.lozano@fleteandopormexico.com</p>
       <p>Teléfono: +52 81 1016 9062</p>
     </footer>
