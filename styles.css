@@ -112,10 +112,14 @@ nav ul a:hover { border-bottom-color: var(--yellow); }
   text-align: center;
   padding: 5rem 2rem;
   background-color: var(--dark);
-  background-image: url('assets/hero-final.png');
+  background-image: url('assets/hero-final.webp');
   background-size: cover;
   background-position: center;
   color: var(--white);
+}
+
+@media (max-width: 760px) {
+  #home { background-image: url('assets/hero-final-movil.webp'); }
 }
 
 #home::before {
